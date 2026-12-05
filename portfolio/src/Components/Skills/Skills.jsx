@@ -1,4 +1,3 @@
-import React from "react";
 import skills from "../../Data/Skills.json";
 import styles from "./Skills.module.css";
 import { getImageUrl } from "../../utils";
@@ -8,11 +7,15 @@ const Skills = () => {
       <h2 className={styles.title}>What i Do 👇</h2>
       <div className={styles.content}>
         <div className={styles.skills}>
-          {skills.map((skill, id) => {
+          {skills.map((skill) => {
             return (
-              <div key={id} className={styles.skill}>
+              <div key={skill.title} className={styles.skill}>
                 <div className={styles.skillImageContainer}>
-                  <img src={getImageUrl(skill.imageSrc)} alt="Skills Image" />
+                  <img
+                    src={getImageUrl(skill.imageSrc)}
+                    alt=""
+                    aria-hidden="true"
+                  />
                 </div>
                 <p>{skill.title}</p>
               </div>

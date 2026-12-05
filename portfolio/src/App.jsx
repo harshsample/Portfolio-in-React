@@ -12,7 +12,7 @@ import Skills from "./Components/Skills/Skills";
 
 function App() {
   return (
-    <div className={styles.App}>
+    <div className={styles.App} id="top">
       <Navbar />
       <Hero />
       <About />

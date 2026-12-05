@@ -14,7 +14,16 @@
     "company": "Inc Infotech Private Ltd.",
     "workAs": "Worked as backend developer in .net core api",
     "technology": "Technology : .Net core api, ssms, React, Material UI.",
-    "duration": " 28th Jan 2024 - Present",
+    "duration": " 28th Jan 2024 - Aug 2024",
     "description": "Worked in .net core API,  at Inc Infotech Private Ltd.  developing fast APIs. Also worked on the live project.Working on live Project"
+  },
+  {
+    "title": "Associate Software Engineer",
+    "imageSrc": "Experience/casepoint.png",
+    "company": "Casepoint Pvt. Ltd.",
+    "workAs": "Working as an Associate Software Engineer",
+    "technology": "Technology: .NET Core API, MVC, Redis, Elasticsearch, RabbitMQ, LLMs, vLLM, LangChain",
+    "duration": "Sep 2024 - Present",
+    "description": "Contributing to a live eDiscovery product by building and enhancing backend APIs and services that support secure workflows for collecting, processing, analyzing, reviewing, and producing data. Working with caching, search, messaging, and LLM technologies to support scalable legal discovery workflows."
   }
 ]

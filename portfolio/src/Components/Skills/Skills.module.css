@@ -26,34 +26,44 @@
   width: 45%;
   display: flex;
   flex-wrap: wrap;
-  gap: 11px;
+  justify-content: center;
+  align-content: flex-start;
+  gap: 24px 12px;
 }
 
 .skill {
+  flex: 0 1 120px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
+  text-align: center;
 }
 
 .skillImageContainer {
   background-color: var(--color-secondary);
-  border-radius: 100%;
+  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100px;
-  height: 100px;
+  flex: 0 0 88px;
+  width: 88px;
+  height: 88px;
 }
 
 .skillImageContainer img {
-  width: 70px;
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
 }
 
 .skill p {
-  font-size: 25px;
+  width: 100%;
+  min-height: 2.4em;
+  font-size: 17px;
   font-family: var(--font-roboto);
   font-weight: 500;
+  line-height: 1.2;
 }
 
 .description {
@@ -85,17 +95,14 @@
     width: 100%;
   }
 
+  .skills {
+    max-width: 700px;
+  }
+
   .skillImageContainer {
+    flex-basis: 80px;
     width: 80px;
     height: 80px;
-  }
-
-  .skillImageContainer img {
-    width: 50px;
-  }
-
-  .skill p {
-    font-size: 20px;
   }
 
   .description {
@@ -114,16 +121,18 @@
   }
 
   .skillImageContainer {
-    width: 70px;
-    height: 70px;
+    flex-basis: 72px;
+    width: 72px;
+    height: 72px;
   }
 
   .skillImageContainer img {
-    width: 45px;
+    width: 52px;
+    height: 52px;
   }
 
   .skill p {
-    font-size: 18px;
+    font-size: 15px;
   }
 
   .description {
@@ -146,17 +155,22 @@
 
   .skills {
     width: 100%;
-    flex-direction: row;
-    justify-content: center;
+    gap: 20px 10px;
+  }
+
+  .skill {
+    flex-basis: 106px;
   }
 
   .skillImageContainer {
-    width: 60px;
-    height: 60px;
+    flex-basis: 64px;
+    width: 64px;
+    height: 64px;
   }
 
   .skillImageContainer img {
-    width: 40px;
+    width: 46px;
+    height: 46px;
   }
 
   .skill p {

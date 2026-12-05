@@ -1,4 +1,3 @@
-import React from "react";
 import { getImageUrl } from "../../utils";
 import styles from "./Hero.module.css";
 
@@ -6,7 +5,7 @@ const Hero = () => {
   return (
     <section className={styles.container}>
       <div className={styles.content}>
-        <h2 className={styles.title}>Hi, I'm Harsh</h2>
+        <h1 className={styles.title}>Hi, I&apos;m Harsh</h1>
         <p className={styles.description}>
           Seeking an opportunity to work for an organization that values
           professional development and provides a platform to enhance skills and
@@ -57,6 +56,7 @@ const Hero = () => {
             href="https://drive.google.com/file/d/1oetHD-L2tyAKZGGi0Y84dIuFZyxoc6QW/view?usp=sharing"
             className={styles.contactBtn}
             target="_blank"
+            rel="noopener noreferrer"
           >
             My Resume
           </a>

@@ -1,24 +1,35 @@
-import React from "react";
+import PropTypes from "prop-types";
 import { getImageUrl } from "../../utils";
 import styles from "./AchivmentCard.module.css";
 const AchivmentCard = ({
-  imageSrc, // renamed from `experience`
+  imageSrc,
   title,
   description,
   link,
 }) => {
   return (
-    <div className={styles.container}>
-      <a href={link} target="_blank">
-        <img src={getImageUrl(imageSrc)} className={styles.image} alt="Image" />
+    <article className={styles.container}>
+      <a href={link} target="_blank" rel="noopener noreferrer">
+        <img
+          src={getImageUrl(imageSrc)}
+          className={styles.image}
+          alt={`Certificate: ${title}`}
+        />
       </a>
       <h3 className={styles.title}>{title}</h3>
 
       <ul className={styles.ulStyle}>
         <li className={styles.liStyle}>{description}</li>
       </ul>
-    </div>
+    </article>
   );
+};
+
+AchivmentCard.propTypes = {
+  imageSrc: PropTypes.string.isRequired,
+  title: PropTypes.string.isRequired,
+  description: PropTypes.string.isRequired,
+  link: PropTypes.string.isRequired,
 };
 
 export default AchivmentCard;

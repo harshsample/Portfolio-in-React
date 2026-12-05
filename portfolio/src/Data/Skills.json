@@ -20,8 +20,36 @@
     "imageSrc": "skills/react.png"
   },
   {
-    "title": ".Net",
+    "title": ".NET Core API",
+    "imageSrc": "skills/dotnet-mark.svg"
+  },
+  {
+    "title": "ASP.NET MVC",
     "imageSrc": "skills/charp.png"
+  },
+  {
+    "title": "Redis",
+    "imageSrc": "skills/redis.svg"
+  },
+  {
+    "title": "Elasticsearch",
+    "imageSrc": "skills/elasticsearch-bright.svg"
+  },
+  {
+    "title": "RabbitMQ",
+    "imageSrc": "skills/rabbitmq.svg"
+  },
+  {
+    "title": "LLMs",
+    "imageSrc": "skills/llms.svg"
+  },
+  {
+    "title": "vLLM",
+    "imageSrc": "skills/vllm.svg"
+  },
+  {
+    "title": "LangChain",
+    "imageSrc": "skills/langchain.svg"
   },
   {
     "title": "Java",
