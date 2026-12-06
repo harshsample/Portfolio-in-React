@@ -53,12 +53,10 @@ const Hero = () => {
             Contact me
           </a>
           <a
-            href="https://drive.google.com/file/d/1oetHD-L2tyAKZGGi0Y84dIuFZyxoc6QW/view?usp=sharing"
+            href="https://drive.google.com/uc?export=download&id=1lWQW4EOVDDQPFi-bbbhGImaAmPOUyczR"
             className={styles.contactBtn}
-            target="_blank"
-            rel="noopener noreferrer"
           >
-            My Resume
+            Download Resume
           </a>
         </div>
       </div>

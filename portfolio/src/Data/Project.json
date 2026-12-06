@@ -1,5 +1,12 @@
 [
   {
+    "imageSrc": "projects/project.png",
+    "title": "Event Rift (Virtual Event Hub)",
+    "description": "A virtual event platform where organizations can host live events. Admins can approve or reject organizations and events, while users can purchase tickets and join events. Redis, RabbitMQ, and SignalR support real-time notifications and communication during streams.",
+    "techStack": "Kendo UI, HTML, CSS, JavaScript, jQuery, ASP.NET Core API, Redis, RabbitMQ, SignalR, PostgreSQL",
+    "code": ""
+  },
+  {
     "imageSrc": "projects/PizzaStore.png",
     "title": "Pizza Store",
     "description": "Pizza inserts, update, Delete, and add by admin, and Users see pizzas and sort their veg and non-veg or search and order them By making payment And other functions.",
